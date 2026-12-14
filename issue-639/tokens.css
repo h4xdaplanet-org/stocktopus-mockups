@@ -1,0 +1,156 @@
+/* Inkwell snapshot from packages/ui/src/inkwell.css at f2134bb8b.
+   As in UX1, use numeric RGB values. Expose @theme properties to plain HTML. */
+:root,
+[data-theme="light"] {
+  --bg: rgb(246 243 236);
+  --surface: rgb(255 253 248);
+  --surface2: rgb(246 243 236);
+  --border: rgb(228 223 210);
+  --border2: rgb(207 200 184);
+  --text: rgb(19 26 43);
+  --text2: rgb(47 55 71);
+  --text3: rgb(74 82 99);
+  --text4: rgb(74 82 99);
+  --violet: rgb(245 165 36);
+  --violetfg: rgb(19 26 43);
+  --vsoft: rgb(236 230 214);
+  --vsoftfg: rgb(19 26 43);
+  --action-text: rgb(138 75 0);
+  --chip: rgb(236 231 219);
+  --chipfg: rgb(47 55 71);
+  --input: rgb(255 253 248);
+  --pos: rgb(13 107 65);
+  --neg: rgb(162 35 26);
+  --shadow: none;
+  --track-off: rgb(217 212 199);
+  --amber-bg: rgb(245 165 36 / 18%);
+  --amber-fg: rgb(138 75 0);
+  --red-bg: rgb(180 35 24 / 10%);
+  --red-fg: rgb(162 35 26);
+  --blue-bg: rgb(19 26 43 / 7%);
+  --blue-fg: rgb(19 26 43);
+  --green-bg: rgb(15 122 74 / 12%);
+  --green-fg: rgb(13 107 65);
+}
+
+[data-theme="dark"] {
+  --bg: rgb(11 18 32);
+  --surface: rgb(17 26 44);
+  --surface2: rgb(14 22 38);
+  --border: rgb(34 48 74);
+  --border2: rgb(47 64 99);
+  --text: rgb(232 238 249);
+  --text2: rgb(201 213 234);
+  --text3: rgb(159 176 204);
+  --text4: rgb(159 176 204);
+  --violet: rgb(255 180 84);
+  --violetfg: rgb(11 18 32);
+  --vsoft: rgb(26 39 64);
+  --vsoftfg: rgb(232 238 249);
+  --action-text: rgb(255 180 84);
+  --chip: rgb(26 39 64);
+  --chipfg: rgb(201 213 234);
+  --input: rgb(14 22 38);
+  --pos: rgb(110 231 168);
+  --neg: rgb(255 138 122);
+  --shadow: none;
+  --track-off: rgb(42 58 88);
+  --amber-bg: rgb(255 180 84 / 14%);
+  --amber-fg: rgb(255 180 84);
+  --red-bg: rgb(255 138 122 / 12%);
+  --red-fg: rgb(255 138 122);
+  --blue-bg: rgb(232 238 249 / 8%);
+  --blue-fg: rgb(232 238 249);
+  --green-bg: rgb(110 231 168 / 12%);
+  --green-fg: rgb(110 231 168);
+}
+
+:root {
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface2: var(--surface2);
+  --color-border: var(--border);
+  --color-border2: var(--border2);
+  --color-text: var(--text);
+  --color-text2: var(--text2);
+  --color-text3: var(--text3);
+  --color-text4: var(--text4);
+  --color-violet: var(--violet);
+  --color-violetfg: var(--violetfg);
+  --color-vsoft: var(--vsoft);
+  --color-vsoftfg: var(--vsoftfg);
+  --color-action-text: var(--action-text);
+  --color-chip: var(--chip);
+  --color-chipfg: var(--chipfg);
+  --color-input: var(--input);
+  --color-pos: var(--pos);
+  --color-neg: var(--neg);
+  --color-track-off: var(--track-off);
+  --color-accent: var(--text);
+
+  --color-amber-bg: var(--amber-bg);
+  --color-amber-fg: var(--amber-fg);
+  --color-red-bg: var(--red-bg);
+  --color-red-fg: var(--red-fg);
+  --color-blue-bg: var(--blue-bg);
+  --color-blue-fg: var(--blue-fg);
+  --color-green-bg: var(--green-bg);
+  --color-green-fg: var(--green-fg);
+
+  /* Flattened (UX4 D3). Names kept so components do not change. */
+  --radius-check: 3px;
+  --radius-chip: 3px;
+  --radius-tab: 4px;
+  --radius-control: 5px;
+  --radius-panel: 4px;
+  --radius-thumb: 4px;
+  --radius-callout: 4px;
+  --radius-tile: 4px;
+  --radius-card: 4px;
+  --radius-full: 999px;
+
+  --shadow-card: var(--shadow);
+
+  /* Accepted D6: phone cards/tabs, compact rail, wide contextual detail. */
+  --breakpoint-compact: 60rem; /* 960px */
+  --breakpoint-desk: 82.5rem; /* 1320px */
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 400;
+  src: url("fonts/instrument-sans-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 500;
+  src: url("fonts/instrument-sans-500.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 600;
+  src: url("fonts/instrument-sans-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 700;
+  src: url("fonts/instrument-sans-700.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 400;
+  src: url("fonts/ibm-plex-mono-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-weight: 500;
+  src: url("fonts/ibm-plex-mono-500.woff2") format("woff2");
+}
